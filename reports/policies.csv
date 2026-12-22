@@ -1,0 +1,5 @@
+policy,cutoff,alerts,found,missed,false_alarms,precision,recall,cost
+No checks,1.01,0,0,39,0,0.0,0.0,39000.0
+Check all,0.0,2000,39,0,1961,0.0195,1.0,65600.0
+Default cutoff,0.5,28,26,13,2,0.9285714285714286,0.6666666666666666,24100.0
+Selected cutoff,0.08,86,29,10,57,0.3372093023255814,0.7435897435897436,23750.0
